@@ -1,4 +1,76 @@
+### Player
+|  Responsibility   | Collaborators  |
+|  ----  | ----  |
+|represent a player | Database|
+| keeps its corresponding information| Camera|
+| | Comment|
+| | DisplayPlayerInfoButton|
 
+### Database
+|  Responsibility   | Collaborators  |
+|  ----  | ----  |
+|stores the information of players and QR codes| QrCode|
+| | Player|
+| | Geolocation|
+
+
+### QRCode
+|  Responsibility   | Collaborators  |
+|  ----  | ----  |
+| store corresponding QR Code | QrCodeScanner|
+| | Database|
+
+### QrCodeScanner
+|  Responsibility   | Collaborators  |
+|  ----  | ----  |
+| Scan photo and process it to return the QrCode| QrCode |
+| | ScanningButton|
+
+### Geolocation
+|  Responsibility   | Collaborators  |
+|  ----  | ----  |
+| represent and stores the corresponding information of a location| Database |
+
+
+### Comment
+|  Responsibility   | Collaborators  |
+|  ----  | ----  |
+|represent and store the corresponding information of a comment | Player|
+
+### Camera
+|  Responsibility   | Collaborators  |
+|  ----  | ----  |
+| Implement with the functionality of taking pictures | QrCodeScanner|
+
+### Profile
+|  Responsibility   | Collaborators  |
+|  ----  | ----  |
+| Displays player's corresponding data | DisplayPlayerInfoButton|
+| provides UI to update Player | Player|
+
+### Map
+|  Responsibility   | Collaborators  |
+|  ----  | ----  |
+| Displays nearby QR codes | Database|
+| | Geolocation |
+
+### Login
+|  Responsibility | Collaborators  |
+|  ----  | ----  |
+|  Allowing user to login | Player|
+| | Database|
+
+### Leaderboard
+|  Responsibility | Collaborators  |
+|  ----  | ----  |
+| Displays top players as a list | Player|
+| | Database|
+
+### PlayerSearchPage
+|  Responsibility | Collaborators  |
+|  ----  | ----  |
+| Implements interface to search for other players | Player |
+| | Database|
 
 ### WriteComment
 |Responsibility|Collaborator|
