@@ -42,6 +42,8 @@
 |  Responsibility   | Collaborators  |
 |  ----  | ----  |
 | Implement with the functionality of taking pictures | QrCodeScanner|
+
+### ???
 |Collaborator|Responsibility|
 |  ----  | ----  |
 | Database | retrieve comment 
