@@ -29,7 +29,7 @@ DisplayNearbyCodeButton
 
 |Collaborator|Responsibility|
 |  ----  | ----  |
-| Database| cDisplay nearby QRcode
+| Database| Display nearby QRcode
 | QRCode 
 | Map
 
