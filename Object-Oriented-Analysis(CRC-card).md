@@ -54,7 +54,7 @@
 
 ### ConfirmLogin
 
-|Collaborator|Responsibility|
+|Collaborator|Collaborator|
 |  ----  | ----  |
 | Database| confirm login
 | player
@@ -63,7 +63,7 @@
 
 ### SearchPlayerButton
 
-|Collaborator|Responsibility|
+|Collaborator|Collaborator|
 |  ----  | ----  |
 | Database| search for user
 | player | 
@@ -71,7 +71,7 @@
 
 ### DisplayNearbyCodeButton
 
-|Collaborator|Responsibility|
+|Collaborator|Collaborator|
 |  ----  | ----  |
 | Database| Display nearby QRcode
 | QRCode 
@@ -80,7 +80,7 @@
 
 ### ScanningButton
 
-|Collaborator|Responsibility|
+|Collaborator|Collaborator|
 |  ----  | ----  |
 | Database| Open camera for scanning
 | QRCode
@@ -88,13 +88,13 @@
 
 ### DisplayPlayerInfoButton
 
-|Collaborator|Responsibility|
+|Collaborator|Collaborator|
 |  ----  | ----  |
 | Database| represent a Player
 | player
 
 ### PlayerSearchPage
-|Collaborator|Responsibility|
+|Collaborator|Collaborator|
 |  ----  | ----  |
 |  Implements interface to search for other player| Database
 || player 
