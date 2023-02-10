@@ -1,4 +1,4 @@
-###WriteComment
+### WriteComment
 
 |Collaborator|Responsibility|
 |  ----  | ----  |
@@ -8,7 +8,7 @@
 | Profile |
 
 
-ConfirmLogin
+### ConfirmLogin
 
 |Collaborator|Responsibility|
 |  ----  | ----  |
@@ -17,7 +17,7 @@ ConfirmLogin
 | Login
 
 
-SearchPlayerButton
+### SearchPlayerButton
 
 |Collaborator|Responsibility|
 |  ----  | ----  |
@@ -25,7 +25,7 @@ SearchPlayerButton
 | player | 
 
 
-DisplayNearbyCodeButton
+### DisplayNearbyCodeButton
 
 |Collaborator|Responsibility|
 |  ----  | ----  |
@@ -34,7 +34,7 @@ DisplayNearbyCodeButton
 | Map
 
 
-ScanningButton
+### ScanningButton
 
 |Collaborator|Responsibility|
 |  ----  | ----  |
@@ -42,7 +42,7 @@ ScanningButton
 | QRCode
 
 
-DisplayPlayerInfoButton
+### DisplayPlayerInfoButton
 
 |Collaborator|Responsibility|
 |  ----  | ----  |
