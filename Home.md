@@ -13,7 +13,7 @@ Yujie Wen         ywen7               ganfanlen
 
 # Project 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W23T35/CatchTheCode/issues)
-* [User Interface Mockups and Storyboard Sequences]()
+* [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Object-Oriented-Analysis(CRC-card))
 * [Tool Use](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Tool-Used)
 * [Individual Contribution](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Individual-Contribution)
