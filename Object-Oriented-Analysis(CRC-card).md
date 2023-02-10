@@ -9,8 +9,45 @@ WriteComment
 
 
 ConfirmLogin
+
 |Collaborator|Responsibility|
 |  ----  | ----  |
 | Database| confirm login
 | player
 | Login
+
+
+SearchPlayerButton
+
+|Collaborator|Responsibility|
+|  ----  | ----  |
+| Database| search for user
+| player | 
+
+
+DisplayNearbyCodeButton
+
+|Collaborator|Responsibility|
+|  ----  | ----  |
+| Database| cDisplay nearby QRcode
+| QRCode 
+| Map
+
+
+ScanningButton
+
+|Collaborator|Responsibility|
+|  ----  | ----  |
+| Database| Open camera for scanning
+| QRCode
+
+
+DisplayPlayerInfoButton
+
+|Collaborator|Responsibility|
+|  ----  | ----  |
+| Database| represent a Player
+| player
+
+
+
