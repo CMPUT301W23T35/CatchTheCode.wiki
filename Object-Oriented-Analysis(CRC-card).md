@@ -96,29 +96,9 @@
 ### PlayerSearchPage
 |Collaborator|Responsibility|
 |  ----  | ----  |
-| Database|  Implements interface to search for other players
-| player 
+||  Implements interface to search for other player| Database
+|| player 
 
 
-|Collaborator|Responsibility|
-|  ----  | ----  |
-| Database| represent a Player
-| player
 
 
-|Collaborator|Responsibility|
-|  ----  | ----  |
-| Database| represent a Player
-| player
-
-
-|Collaborator|Responsibility|
-|  ----  | ----  |
-| Database| represent a Player
-| player
-
-
-|Collaborator|Responsibility|
-|  ----  | ----  |
-| Database| represent a Player
-| player
