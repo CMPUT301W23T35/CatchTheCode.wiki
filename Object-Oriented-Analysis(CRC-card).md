@@ -1,60 +1,17 @@
+
+
 ### WriteComment
-### Player
-|  Responsibility   | Collaborators  |
+|Responsibility|Collaborator|
 |  ----  | ----  |
-|represent a player | Database|
-| keeps its corresponding information| Camera|
-| | Comment|
-| | DisplayPlayerInfoButton|
-
-### Database
-|  Responsibility   | Collaborators  |
-|  ----  | ----  |
-|stores the information of players and QR codes| QrCode|
-| | Player|
-| | Geolocation|
-
-
-### QRCode
-|  Responsibility   | Collaborators  |
-|  ----  | ----  |
-| store corresponding QR Code | QrCodeScanner|
-| | Database|
-
-### QrCodeScanner
-|  Responsibility   | Collaborators  |
-|  ----  | ----  |
-| Scan photo and process it to return the QrCode| QrCode |
-| | ScanningButton|
-
-### Geolocation
-|  Responsibility   | Collaborators  |
-|  ----  | ----  |
-| represent and stores the corresponding information of a location| Database |
-
-
-### Comment
-|  Responsibility   | Collaborators  |
-|  ----  | ----  |
-|represent and store the corresponding information of a comment | Player|
-
-### Camera
-|  Responsibility   | Collaborators  |
-|  ----  | ----  |
-| Implement with the functionality of taking pictures | QrCodeScanner|
-
-### ???
-|Collaborator|Responsibility|
-|  ----  | ----  |
-| Database | retrieve comment 
-| player| Send comment to DB for storing
-| Comment|
-| Profile |
+|retrieve comment | Database 
+|  Send comment to DB for storing| player
+|| Comment|
+|| Profile |
 
 
 ### ConfirmLogin
 
-|Collaborator|Collaborator|
+|Responsibility|Collaborator|
 |  ----  | ----  |
 | Database| confirm login
 | player
@@ -63,7 +20,7 @@
 
 ### SearchPlayerButton
 
-|Collaborator|Collaborator|
+|Responsibility|Collaborator|
 |  ----  | ----  |
 | Database| search for user
 | player | 
@@ -71,7 +28,7 @@
 
 ### DisplayNearbyCodeButton
 
-|Collaborator|Collaborator|
+|Responsibility|Collaborator|
 |  ----  | ----  |
 | Database| Display nearby QRcode
 | QRCode 
@@ -80,7 +37,7 @@
 
 ### ScanningButton
 
-|Collaborator|Collaborator|
+|Responsibility|Collaborator|
 |  ----  | ----  |
 | Database| Open camera for scanning
 | QRCode
@@ -88,13 +45,13 @@
 
 ### DisplayPlayerInfoButton
 
-|Collaborator|Collaborator|
+|Responsibility|Collaborator|
 |  ----  | ----  |
 | Database| represent a Player
 | player
 
 ### PlayerSearchPage
-|Collaborator|Collaborator|
+|Responsibility|Collaborator|
 |  ----  | ----  |
 |  Implements interface to search for other player| Database
 || player 
