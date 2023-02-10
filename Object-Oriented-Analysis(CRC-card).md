@@ -13,42 +13,42 @@
 
 |Responsibility|Collaborator|
 |  ----  | ----  |
-| Database| confirm login
-| player
-| Login
+| confirm login| Database
+|| player
+|| Login
 
 
 ### SearchPlayerButton
 
 |Responsibility|Collaborator|
 |  ----  | ----  |
-| Database| search for user
-| player | 
+|search for user| Database
+|| player  
 
 
 ### DisplayNearbyCodeButton
 
 |Responsibility|Collaborator|
 |  ----  | ----  |
-| Database| Display nearby QRcode
-| QRCode 
-| Map
+|Display nearby QRcode| Database| 
+|| QRCode 
+|| Map
 
 
 ### ScanningButton
 
 |Responsibility|Collaborator|
 |  ----  | ----  |
-| Database| Open camera for scanning
-| QRCode
+|Open camera for scanning| Database
+|| QRCode
 
 
 ### DisplayPlayerInfoButton
 
 |Responsibility|Collaborator|
 |  ----  | ----  |
-| Database| represent a Player
-| player
+|represent a Player| Database| 
+|| player
 
 ### PlayerSearchPage
 |Responsibility|Collaborator|
