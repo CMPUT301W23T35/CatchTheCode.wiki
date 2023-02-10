@@ -1,5 +1,4 @@
-# Welcome
-Welcome to the CatchTheCode wiki!
+# Welcome to the CatchTheCode wiki!
 
 # Team Members
 ```
