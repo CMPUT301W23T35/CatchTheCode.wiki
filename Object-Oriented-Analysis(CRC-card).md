@@ -2,7 +2,7 @@ WriteComment
 
 |Collaborator|Responsibility|
 |  ----  | ----  |
-| Database | A Edit text that retrieve comment and store comment about a QRCode in the database
-| player| 
+| Database | retrieve comment 
+| player| Send comment to DB for storing
 | Comment|
 | Profile |
