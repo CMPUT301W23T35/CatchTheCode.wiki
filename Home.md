@@ -17,3 +17,4 @@ Yujie Wen         ywen7               ganfanlen
 * [User Interface Mockups and Storyboard Sequences]()
 * [Object-Oriented Analysis](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Object-Oriented-Analysis(CRC-card))
 * [Tool Use](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Tool-Used)
+* [Individual Contribution]()
