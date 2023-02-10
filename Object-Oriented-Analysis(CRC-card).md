@@ -96,7 +96,7 @@
 ### PlayerSearchPage
 |Collaborator|Responsibility|
 |  ----  | ----  |
-||  Implements interface to search for other player| Database
+|  Implements interface to search for other player| Database
 || player 
 
 
