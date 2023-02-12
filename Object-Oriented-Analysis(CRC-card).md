@@ -54,11 +54,7 @@
 | Displays nearby QR codes | Database|
 | | Geolocation |
 
-### Login
-|  Responsibility | Collaborators  |
-|  ----  | ----  |
-|  Allowing user to login | Player|
-| | Database|
+
 
 ### Leaderboard
 |  Responsibility | Collaborators  |
