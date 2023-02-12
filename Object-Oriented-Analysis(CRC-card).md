@@ -77,13 +77,6 @@
 || Profile |
 
 
-### ConfirmLogin
-
-|Responsibility|Collaborator|
-|  ----  | ----  |
-| confirm login| Database
-|| player
-|| Login
 
 
 ### SearchPlayerButton
