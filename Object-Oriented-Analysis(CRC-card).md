@@ -1,3 +1,4 @@
+---------------------------------Below is the Model---------------------------
 ### Player
 |  Responsibility   | Collaborators  |
 |  ----  | ----  |
@@ -42,6 +43,7 @@
 |  ----  | ----  |
 | Implement with the functionality of taking pictures | QrCodeScanner|
 
+--------------------------------Below is View---------------------------------
 ### Profile
 |  Responsibility   | Collaborators  |
 |  ----  | ----  |
@@ -68,6 +70,8 @@
 | Implements interface to search for other players | Player |
 | | Database|
 
+
+---------------------------------Below is controller--------------------------
 ### WriteComment
 |Responsibility|Collaborator|
 |  ----  | ----  |
