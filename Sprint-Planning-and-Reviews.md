@@ -6,7 +6,7 @@ The work has been mainly divided into three parts:
 
 ***
 
-**Task 1:**
+**Task 1:**(Starting Feb.20th)
 
 `US 06.01.01`
 `As a player, I want to see a map of geo-locations of nearby QR codes.`
@@ -22,7 +22,7 @@ The work has been mainly divided into three parts:
 
 ***
 
-**Task 2:**
+**Task 2:**(Starting Feb.20th)
 
 `US 02.01.01`
 `As a player, I want to be able to scan QR codes and record a photo of the location or object, and the geolocation of the location or object.`
@@ -33,7 +33,7 @@ The work has been mainly divided into three parts:
 
 ***
 
-**Task 3:**
+**Task 3:**(Starting Feb 27th)
 
 `US 04.01.01`
 `As a player, I want a profile with a unique username and my contact information.`
@@ -52,7 +52,7 @@ The work has been mainly divided into three parts:
 
 ***
 
-**Task 4:**
+**Task 4:**(Starting Feb 20th)
 
 `US 04.02.01 `
 `As a player, I do not want to log into my application using a username and password as my device can identify me.`
