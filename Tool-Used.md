@@ -2,4 +2,6 @@
 * figma
 * invision
 * draw.io
+* Wechat
+* Zoom
 
