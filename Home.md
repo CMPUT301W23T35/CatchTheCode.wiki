@@ -11,14 +11,14 @@ Boshen Lin        blin1               Edward7n15
 Yujie Wen         ywen7               ganfanlen
 ```
 
-# Project 2 Deliverables
+# Project Part 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301W23T35/CatchTheCode/issues)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Object-Oriented Analysis](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Object-Oriented-Analysis(CRC-card))
 * [Tool Use](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Tool-Used)
 * [Individual Contribution](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Individual-Contribution)
 
-# Project 3 Deliverables
+# Project Part 3 Deliverables
 * [Addressing Feedback]()
 * [Code Base of Prototype](https://github.com/CMPUT301W23T35/CatchTheCode)
 * [Code Documentation](https://github.com/CMPUT301W23T35/CatchTheCode/tree/master/doc/javadoc)
