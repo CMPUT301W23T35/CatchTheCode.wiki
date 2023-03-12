@@ -21,9 +21,9 @@ Yujie Wen         ywen7               ganfanlen
 # Project 3 Deliverables
 * [Addressing Feedback]()
 * [Code Base of Prototype](https://github.com/CMPUT301W23T35/CatchTheCode)
-* [Code Documentation]()
-* [Test Cases]()
-* [Object-Oriented Design]()
+* [Code Documentation](https://github.com/CMPUT301W23T35/CatchTheCode/tree/master/doc/javadoc)
+* [Test Cases](https://github.com/CMPUT301W23T35/CatchTheCode/tree/master/CatchTheCode/app/src/androidTest/java/com/example/catchthecode)
+* [Object-Oriented Design](https://github.com/CMPUT301W23T35/CatchTheCode/blob/master/doc/uml.png)
 * [Product Backlog](https://github.com/CMPUT301W23T35/CatchTheCode/issues)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Updated-User-Interface-Mockups-and-Storyboard-Sequences)
 * [Sprint Planning and Reviews](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Sprint-Planning-and-Reviews)
