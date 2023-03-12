@@ -19,7 +19,7 @@ Yujie Wen         ywen7               ganfanlen
 * [Individual Contribution](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Individual-Contribution)
 
 # Project Part 3 Deliverables
-* [Addressing Feedback]()
+* [Addressing Feedback](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Project-Part-3-Addressing-Feedback)
 * [Code Base of Prototype](https://github.com/CMPUT301W23T35/CatchTheCode)
 * [Code Documentation](https://github.com/CMPUT301W23T35/CatchTheCode/tree/master/doc/javadoc)
 * [Test Cases](https://github.com/CMPUT301W23T35/CatchTheCode/tree/master/CatchTheCode/app/src/androidTest/java/com/example/catchthecode)
