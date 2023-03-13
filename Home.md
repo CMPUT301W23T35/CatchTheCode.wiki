@@ -20,7 +20,6 @@ Yujie Wen         ywen7               ganfanlen
 
 # Project Part 3 Deliverables
 * [Addressing Feedback](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Project-Part-3-Addressing-Feedback)
-* [Code Base of Prototype](https://github.com/CMPUT301W23T35/CatchTheCode)
 * [Code Documentation](https://github.com/CMPUT301W23T35/CatchTheCode/tree/master/doc/javadoc)
 * [Test Cases](https://github.com/CMPUT301W23T35/CatchTheCode/tree/master/CatchTheCode/app/src/androidTest/java/com/example/catchthecode)
 * [Object-Oriented Design](https://github.com/CMPUT301W23T35/CatchTheCode/blob/master/doc/uml.png)
