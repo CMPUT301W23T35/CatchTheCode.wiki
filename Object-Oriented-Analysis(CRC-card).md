@@ -70,6 +70,51 @@
 | Implements interface to search for other players | Player |
 | | Database|
 
+### CollectionActivity
+|  Responsibility | Collaborators  |
+|  ----  | ----  |
+| the activity to show the collection Page | CommentActivity |
+| | DataBase|
+
+### CommentActivity
+|  Responsibility | Collaborators  |
+|  ----  | ----  |
+| the activity to show the comment of the QR code | CollectionActivity |
+| | DataBase|
+
+### FriendPageActivity
+|  Responsibility | Collaborators  |
+|  ----  | ----  |
+| the activity to show the friend page | DataBase |
+
+### MapsActivity
+|  Responsibility | Collaborators  |
+|  ----  | ----  |
+| represent the map Activity | DataBase |
+
+### QRCodeActivity
+|  Responsibility | Collaborators  |
+|  ----  | ----  |
+| the activity to show the QR code information page | CollectionActivity |
+| | DataBase|
+
+### ScannedBarcodeActivity
+|  Responsibility | Collaborators  |
+|  ----  | ----  |
+| the activity to scan the QR code | QRCode |
+| | DataBase|
+
+### ScoreBoardActivity
+|  Responsibility | Collaborators  |
+|  ----  | ----  |
+| the activity to show the scoreboard | CollectionActivity |
+| | DataBase|
+
+### SearchActivity
+|  Responsibility | Collaborators  |
+|  ----  | ----  |
+| the activity to show the search page | Player |
+| | DataBase|
 
 ---------------------------------Below is controller--------------------------
 ### WriteComment
