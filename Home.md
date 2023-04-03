@@ -33,7 +33,7 @@ Yujie Wen         ywen7               ganfanlen
 * [Code Documentation(Javadoc)]()
 * [Test Cases]()
 * [Object-Oriented Design(UML)]()
-* [Product Backlog]()
+* [Product Backlog](https://github.com/CMPUT301W23T35/CatchTheCode/issues)
 * [User Interface Mockups and Storyboard Sequences]()
 * [Sprint Planning and Reviews](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Sprint-Planning-and-Reviews)
 * [Tool use](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Tool-Used)
