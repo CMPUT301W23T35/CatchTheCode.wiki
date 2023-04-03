@@ -32,7 +32,7 @@ Yujie Wen         ywen7               ganfanlen
 * [Addressing Feedback]()
 * [Code Documentation(Javadoc)]()
 * [Test Cases]()
-* [Object-Oriented Design(UML)]()
+* [Object-Oriented Design(UML)](https://github.com/CMPUT301W23T35/CatchTheCode/blob/master/doc/uml.svg)
 * [Product Backlog](https://github.com/CMPUT301W23T35/CatchTheCode/issues)
 * [User Interface Mockups and Storyboard Sequences]()
 * [Sprint Planning and Reviews](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Sprint-Planning-and-Reviews)
