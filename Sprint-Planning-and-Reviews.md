@@ -71,29 +71,37 @@ The work has been mainly divided into these parts:
 **Task 1:**(Starting March.21st)
 
 `Minor fix toward Google Map Service`
+
 `Supported the Geolocation Search`
 
 **Task 2:**(Starting March.21st)
 
 `QR Code human readable name/visual representation design`
+
 `QR Code hashing design`
+
 `QR Code picture taking and storage`
+
 `QR Code validating and updating`
 
 **Task 3:**(Starting March.21st)
 
 `Updated the features for collection/profile/scoreboard with more comprehensive options`
+
 `Minor fix toward features`
+
 `Add transition between features`
 
 **Task 4:**(Starting March.28st)
 
 `User Testing`
+
 `JUnit Testing`
 
 **Task 5:**(Starting March.28st)
 
 `Document the whole project`
+
 `Make the code base readable`
 
 
