@@ -28,3 +28,12 @@ Yujie Wen         ywen7               ganfanlen
 * [Sprint Planning and Reviews](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Sprint-Planning-and-Reviews)
 * [Tool use](https://github.com/CMPUT301W23T35/CatchTheCode/wiki/Tool-Used)
 
+# Project Part 4 Deliverables
+* [Addressing Feedback]()
+* [Code Documentation(Javadoc)]()
+* [Test Cases]()
+* [Object-Oriented Design(UML)]()
+* [Product Backlog]()
+* [User Interface Mockups and Storyboard Sequences]()
+* [Sprint Planning and Reviews]()
+* [Tool use]()
