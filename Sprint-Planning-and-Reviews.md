@@ -61,7 +61,7 @@ The work has been mainly divided into three parts:
 
 ****Second Half of the Project****
 
-The work has been mainly divided into three parts:
+The work has been mainly divided into these parts:
 * Google Map and supporting features by Johnson Wu - Task 1
 * Scanning QR code and Firebase usage by Mingbao Feng, Boshen Lin, Jiacheng Wu, Zixu Yu - Task 2
 * User Profile/Scoreboard/User Collection by Louis Ye, Yujie Wen, Jiacheng Wu - Task 3
